@@ -1,0 +1,89 @@
+
+<style>
+  * { box-sizing: border-box; }
+  .wrap { background:#fff; padding:24px; font-family: sans-serif; }
+  .title-row { margin-bottom:16px; }
+  .title-row h2 { font-size:15px; font-weight:600; color:#1a1a1a; margin:0 0 2px; }
+  .title-row p { font-size:12px; color:#6b6b68; margin:0; }
+  table { width:100%; border-collapse:collapse; font-size:12px; }
+  thead tr { border-bottom:1.5px solid #d3d1c7; }
+  th { padding:8px 12px; text-align:left; font-size:10px; font-weight:600; color:#888780; text-transform:uppercase; letter-spacing:0.05em; }
+  td { padding:11px 12px; vertical-align:top; border-bottom:0.5px solid #e8e6df; line-height:1.55; color:#1a1a1a; }
+  tr:last-child td { border-bottom:none; }
+  .col-state { width:29%; }
+  .col-gap   { width:29%; }
+  .col-cap   { width:42%; }
+  .badge { display:inline-block; padding:2px 8px; border-radius:20px; font-size:10px; font-weight:600; margin-bottom:5px; }
+  .b0 { background:#E1F5EE; color:#085041; }
+  .b1 { background:#EEEDFE; color:#3C3489; }
+  .b2 { background:#E6F1FB; color:#0C447C; }
+  .b3 { background:#FAEEDA; color:#633806; }
+  .b4 { background:#EAF3DE; color:#27500A; }
+  .b5 { background:#FAECE7; color:#712B13; }
+  .b6 { background:#FBEAF0; color:#72243E; }
+  .b7 { background:#F1EFE8; color:#444441; }
+  .state-text { color:#5f5e5a; font-size:11px; display:block; margin-top:2px; }
+  .gap-text { color:#2c2c2a; font-size:12px; }
+  .cap-list { margin:0; padding:0; list-style:none; }
+  .cap-list li { padding:1px 0; color:#5f5e5a; font-size:11px; }
+  .cap-list li::before { content:"· "; color:#b4b2a9; }
+</style>
+
+<div class="wrap">
+  <div class="title-row">
+    <h2>Nevada Frontier — Rural Health Gap Analysis</h2>
+    <p>Current state · how to fill the gap · required capabilities</p>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th class="col-state">Current state</th>
+        <th class="col-gap">How to fill the gap</th>
+        <th class="col-cap">Required capabilities</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="badge b0">Access</span><span class="state-text">Patients travel long distances for primary or specialty care, leading to delayed treatment, worsening chronic disease, and higher ED use.</span></td>
+        <td><span class="gap-text">Move the first point of access closer to the patient through a distributed front door across frontier communities.</span></td>
+        <td><ul class="cap-list"><li>Telehealth care stations</li><li>Hospital telehealth suites</li><li>Mobile health units</li><li>Mobile telehealth carts</li><li>Digital intake tools</li></ul></td>
+      </tr>
+      <tr>
+        <td><span class="badge b1">Scale</span><span class="state-text">Rural communities lack the scale, staffing, and service density needed to sustain a full continuum of care.</span></td>
+        <td><span class="gap-text">Build a hub-and-spoke, shared-service operating model so smaller sites can access specialty care without replicating everything locally.</span></td>
+        <td><ul class="cap-list"><li>Regional purchasing</li><li>Shared-service agreements</li><li>Tele-specialty contracting</li><li>Hospital-controlled virtual care workflows</li><li>Consortium governance</li></ul></td>
+      </tr>
+      <tr>
+        <td><span class="badge b2">Prevention</span><span class="state-text">Care is reactive. Patients enter the system after deterioration instead of being identified earlier through structured risk logic.</span></td>
+        <td><span class="gap-text">Shift from encounter-based care to longitudinal management using risk scoring, triage, and action plans.</span></td>
+        <td><ul class="cap-list"><li>AI triage and risk scoring</li><li>Structured intake</li><li>Utilization history capture</li><li>Social risk capture</li><li>EHR-linked action plans</li></ul></td>
+      </tr>
+      <tr>
+        <td><span class="badge b3">Diagnostics</span><span class="state-text">Diagnostic delay creates drop-off between screening, results, referral, and treatment — especially in frontier and correctional settings.</span></td>
+        <td><span class="gap-text">Push more diagnostic capacity to the point of care so treatment decisions can happen in the same operating loop.</span></td>
+        <td><ul class="cap-list"><li>Rapid test kits</li><li>Point-of-care testing</li><li>Non-contact vital monitoring</li><li>Digital X-ray and ultrasound</li><li>Mobile imaging</li><li>Pharmacy automation</li></ul></td>
+      </tr>
+      <tr>
+        <td><span class="badge b4">Continuity</span><span class="state-text">After the visit, continuity breaks down. Patients miss follow-up, fall out of treatment, or return only after their condition worsens.</span></td>
+        <td><span class="gap-text">Create a closed-loop follow-up layer that makes the next step visible, trackable, and accountable.</span></td>
+        <td><ul class="cap-list"><li>Remote patient monitoring</li><li>Care management dashboards</li><li>Referral tracking</li><li>Patient reminders</li><li>Community health worker outreach</li><li>Recurring telehealth follow-up</li></ul></td>
+      </tr>
+      <tr>
+        <td><span class="badge b5">Revenue</span><span class="state-text">Rural providers may expand access but still lose margin because documentation, coding, and charge capture are inconsistent.</span></td>
+        <td><span class="gap-text">Treat reimbursement as part of the patient journey rather than as a back-office afterthought.</span></td>
+        <td><ul class="cap-list"><li>EHR + revenue cycle workflows</li><li>Telehealth billing</li><li>Coding support</li><li>Payer rule alignment</li><li>Denial monitoring</li><li>Clean-claim discipline</li></ul></td>
+      </tr>
+      <tr>
+        <td><span class="badge b6">Data</span><span class="state-text">Data sits in silos, limiting risk stratification, care gap identification, outcome reporting, and value-based readiness.</span></td>
+        <td><span class="gap-text">Build a shared data spine that connects patient access, clinical documentation, claims, and reporting.</span></td>
+        <td><ul class="cap-list"><li>Interoperable EHR</li><li>Analytics infrastructure</li><li>Data-sharing agreements</li><li>Secure reporting environments</li><li>Care gap dashboards</li></ul></td>
+      </tr>
+      <tr>
+        <td><span class="badge b7">Sustainability</span><span class="state-text">Technology pilots fade after grant funding because they remain extra programs instead of becoming part of core rural operations.</span></td>
+        <td><span class="gap-text">Anchor the model in rural hospital ownership, recurring reimbursement, and workforce redesign so the journey survives beyond the grant period.</span></td>
+        <td><ul class="cap-list"><li>Hospital-controlled billing</li><li>Maintenance agreements</li><li>Shared operating budgets</li><li>Telehealth + RPM reimbursement</li><li>Chronic and transitional care management</li><li>Workforce pathways</li></ul></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
